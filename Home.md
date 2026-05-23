@@ -1,1 +1,11 @@
-Welcome to the BookingAssistant_bot wiki!
+# [Virtual Company Name] - Telegram Bot Project
+
+### 🔗 Project Navigation
+* **Live Bot:** [https://t.me/bookingassistant12_bot)
+* **Project Management:** [Link to GitHub Project Board]
+* **Full Documentation:** [Link to GitHub Wiki]
+
+### 🛠 Technical Summary
+* **Language:**  Python
+* **Database:** PostgreSQL 
+* **Mockup Scenario:** [Insert Selected Scenario Name]
